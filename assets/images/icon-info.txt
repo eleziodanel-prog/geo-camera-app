@@ -1,0 +1,18 @@
+GeoCamera App Icon
+==================
+
+The app icon is stored on CDN (S3) instead of locally to reduce repository size.
+
+CDN URL: https://d2xsxph8kpxj0f.cloudfront.net/310519663744978848/PWstqRda5Q8mv7dbcHSCSn/icon-VXTepW8LhFA4aw3cfpTbYD.webp
+
+The icon is referenced in app.config.ts via the logoUrl field:
+  logoUrl: "https://d2xsxph8kpxj0f.cloudfront.net/310519663744978848/PWstqRda5Q8mv7dbcHSCSn/icon-VXTepW8LhFA4aw3cfpTbYD.webp"
+
+For local development and build, Expo will automatically download and use this icon.
+
+Icon Design:
+- Camera lens with location pin marker
+- Blue and green color scheme
+- Modern, minimalist design
+- 1920x1920px resolution
+- Square format (no rounded corners)
